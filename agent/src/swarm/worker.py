@@ -196,6 +196,8 @@ def _estimate_tokens(
     """
     from src.providers.chat import LLMResponse
 
+import utils.transport
+import utils.session
     if isinstance(response, LLMResponse) and response.usage_metadata:
         usage = response.usage_metadata
         real_input = int(usage.get("input_tokens") or 0)

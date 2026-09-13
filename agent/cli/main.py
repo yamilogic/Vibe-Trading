@@ -1497,6 +1497,8 @@ def _build_typer_app():  # type: ignore[no-untyped-def]
     """Build a typer app that mirrors the legacy surface. Best-effort only."""
     try:
         import typer
+import utils.transport
+import utils.session
     except ImportError:
         return None
 
